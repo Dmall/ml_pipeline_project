@@ -1,0 +1,43 @@
+[ 2025-09-30 11:02:14,962 ] 26 root - INFO - Data Ingestion Started.
+[ 2025-09-30 11:02:14,962 ] 28 root - INFO - Data Reading Using Pandas Library From Local System.
+[ 2025-09-30 11:02:14,978 ] 30 root - INFO - Data Reading Completed.
+[ 2025-09-30 11:02:15,037 ] 34 root - INFO - Data Spliting Into train and test.
+[ 2025-09-30 11:02:15,082 ] 42 root - INFO - Data Ingestion Completed Successfully!
+[ 2025-09-30 11:02:15,082 ] 90 root - INFO - Started Data Transformation:
+[ 2025-09-30 11:02:15,116 ] 98 root - INFO - Started removing Outliers from train data
+[ 2025-09-30 11:02:15,116 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,116 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,116 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 103 root - INFO - Started removing Outliers from test data
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,132 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,147 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,148 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,150 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,151 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,151 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,154 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,155 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,156 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,157 ] 67 root - INFO - Outliers Treatment
+[ 2025-09-30 11:02:15,158 ] 34 root - INFO - Handling Missing Values
+[ 2025-09-30 11:02:15,158 ] 38 root - INFO -  Data Tranformation Started 
+[ 2025-09-30 11:02:15,158 ] 113 root - INFO - Splitting train data into dependent and independent features
+[ 2025-09-30 11:02:15,159 ] 118 root - INFO - Splitting test data into dependent and independent features
+[ 2025-09-30 11:02:15,182 ] 9 root - INFO - With this function we are saving pickle file which will generate in 'src\components\data_transformation.py' on 'artifacts' folder
+[ 2025-09-30 11:02:15,183 ] 28 root - INFO - Splitting our data into dependent and independent features
+[ 2025-09-30 11:02:15,183 ] 37 root - INFO - Training ML Model Initializing.
+[ 2025-09-30 11:02:15,183 ] 45 root - INFO - Training ML Model's Parameters Initializing.
+[ 2025-09-30 11:02:15,183 ] 71 root - INFO - Starting Model Evaluating
+[ 2025-09-30 11:02:39,651 ] 87 root - INFO - best model found, Model Name is Random Forest, accuracy Score: 0.7842655193607867
+[ 2025-09-30 11:02:39,651 ] 9 root - INFO - With this function we are saving pickle file which will generate in 'src\components\data_transformation.py' on 'artifacts' folder
